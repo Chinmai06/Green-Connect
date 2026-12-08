@@ -11,7 +11,7 @@ actually see, so nothing happens.
 ## What GreenConnect does
 
 - **Report a problem** with a photo, location, and description
-- **See what's happening nearby** on a live feed and map
+- **See what's happening nearby** on a live feed and map 
 - **Confirm reports** ("I see this too") so real issues rise to the top
 - **Check air quality anywhere**: use your location, or search and pick any place
   on the map to see its pollution levels in plain language
